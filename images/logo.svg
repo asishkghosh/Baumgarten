@@ -1,0 +1,14 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo background -->
+  <rect width="40" height="40" rx="8" fill="#1f2937"/>
+  
+  <!-- Car icon -->
+  <path d="M12 28C12 29.1046 11.1046 30 10 30C8.89543 30 8 29.1046 8 28C8 26.8954 8.89543 26 10 26C11.1046 26 12 26.8954 12 28Z" fill="white"/>
+  <path d="M32 28C32 29.1046 31.1046 30 30 30C28.8954 30 28 29.1046 28 28C28 26.8954 28.8954 26 30 26C31.1046 26 32 26.8954 32 28Z" fill="white"/>
+  <path d="M30 20H10C8.89543 20 8 19.1046 8 18V14C8 12.8954 8.89543 12 10 12H30C31.1046 12 32 12.8954 32 14V18C32 19.1046 31.1046 20 30 20Z" fill="white"/>
+  <path d="M12 16H28V18H12V16Z" fill="#1f2937"/>
+  
+  <!-- Text -->
+  <text x="45" y="16" font-family="Arial, sans-serif" font-size="12" font-weight="300" fill="#1f2937">Fahrschule</text>
+  <text x="45" y="30" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937">Baumgarten</text>
+</svg>

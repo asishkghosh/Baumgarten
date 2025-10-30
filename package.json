@@ -1,0 +1,31 @@
+{
+  "name": "fahrschule-baumgarten-website",
+  "version": "1.0.0",
+  "description": "Modern website for Fahrschule Baumgarten driving school in Hamburg",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 3000"
+  },
+  "keywords": [
+    "fahrschule",
+    "driving-school",
+    "hamburg",
+    "website",
+    "responsive",
+    "tailwind-css"
+  ],
+  "author": "Fahrschule Baumgarten",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fahrschule-baumgarten/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fahrschule-baumgarten/website/issues"
+  },
+  "homepage": "https://fahrschule-baumgarten.de"
+}

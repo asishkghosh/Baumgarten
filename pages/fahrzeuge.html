@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unsere Fahrzeuge - Fahrschule Baumgarten</title>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#20c8db',
+                        'primary-light': '#4dd4e3',
+                        'primary-dark': '#1bb3c4',
+                        'primary-soft': '#e6f7f9',
+                        'primary-muted': '#7dd3e0',
+                        'secondary': '#1e3a8a',
+                        'secondary-light': '#3b82f6',
+                        'accent': '#f8fafc',
+                        'text-dark': '#1f2937',
+                        'text-light': '#6b7280'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center logo">
+                    <a href="../index.html" class="text-lg font-bold text-gray-900">
+                        FAHRSCHULE BAUMGARTEN
+                    </a>
+                </div>
+                
+                <!-- Navigation Menu -->
+                <div class="hidden lg:flex space-x-6">
+                    <a href="../index.html#home" class="text-gray-600 hover:text-gray-900 transition-colors">Startseite</a>
+                    <a href="../index.html#about" class="text-gray-600 hover:text-gray-900 transition-colors">Über uns</a>
+                    <a href="Führerscheinklassen.html" class="text-gray-600 hover:text-gray-900 transition-colors">Führerscheine</a>
+                    <a href="../index.html#theory" class="text-gray-600 hover:text-gray-900 transition-colors">Theorie</a>
+                    <a href="../index.html#instructors" class="text-gray-600 hover:text-gray-900 transition-colors">Fahrlehrer</a>
+                    <a href="fahrzeuge.html" class="text-gray-900 font-medium">Fahrzeuge</a>
+                    <a href="../index.html#prices" class="text-gray-600 hover:text-gray-900 transition-colors">Preise</a>
+                    <a href="../index.html#contact" class="text-gray-600 hover:text-gray-900 transition-colors">Kontakt</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-600 hover:text-gray-900">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-2">
+                    <a href="../index.html#home" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Startseite</a>
+                    <a href="../index.html#about" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Über uns</a>
+                    <a href="Führerscheinklassen.html" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Führerscheine</a>
+                    <a href="../index.html#theory" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Theorie</a>
+                    <a href="../index.html#instructors" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Fahrlehrer</a>
+                    <a href="fahrzeuge.html" class="text-gray-900 font-medium py-2">Fahrzeuge</a>
+                    <a href="../index.html#prices" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Preise</a>
+                    <a href="../index.html#contact" class="text-gray-600 hover:text-gray-900 transition-colors py-2">Kontakt</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h1 class="text-4xl font-light text-gray-900 mb-4">Unsere Fahrzeuge</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Moderne und zuverlässige Fahrzeuge für eine optimale Fahrschulausbildung. Von Automatik bis Motorrad - wir haben das richtige Fahrzeug für jeden Führerschein.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fahrzeuge Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <!-- Automatik Fahrzeuge -->
+            <div class="mb-16">
+                <h2 class="text-3xl font-light text-center mb-12 text-gray-900">Autos</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- VW Tiguan -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/TiguanMikeSch.jpg" alt="VW Tiguan" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Automatik • SUV
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">VW Tiguan</h3>
+                        <p class="text-gray-600 text-sm">Hochwertiges SUV mit Automatikgetriebe für entspanntes Fahren lernen</p>
+                    </div>
+
+                    <!-- VW Golf 7 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/golf7.jpg" alt="VW Golf 7" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Automatik • Kompakt
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">VW Golf 7</h3>
+                        <p class="text-gray-600 text-sm">Zuverlässiges Fahrzeug mit moderner Automatik-Schaltung</p>
+                    </div>
+
+                    <!-- VW Golf Sportsvan -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/SportsvanRalfA.jpg" alt="VW Golf Sportsvan" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Automatik • Van
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">VW Golf Sportsvan</h3>
+                        <p class="text-gray-600 text-sm">Großer Innenraum mit Automatikgetriebe für komfortables Lernen</p>
+                    </div>
+
+                    <!-- VW Golf 8 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/Golf8Dirk.jpg" alt="VW Golf 8" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Automatik • Digital
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">VW Golf 8</h3>
+                        <p class="text-gray-600 text-sm">Neueste Generation mit digitalem Cockpit und modernster Technik</p>
+                    </div>
+
+                    <!-- KIA Sportage -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/kia_sportage.jpg" alt="KIA Sportage" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Automatik • SUV
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">KIA Sportage</h3>
+                        <p class="text-gray-600 text-sm">Zuverlässiges und komfortables Fahrzeug für Klasse B</p>
+                    </div>
+
+                    <!-- VW T-Roc -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/T-Roc.png" alt="VW T-Roc" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-pink-100 text-pink-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Automatik • Crossover
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">VW T-Roc</h3>
+                        <p class="text-gray-600 text-sm">Kompaktes SUV mit Automatik-Schaltung und sportlichem Design</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Motorräder -->
+            <div class="mb-16">
+                <h2 class="text-3xl font-light text-center mb-12 text-gray-900">Motorräder</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Suzuki GSX 125 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/SuzukiGSX125.jpg" alt="Suzuki GSX 125" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-red-100 text-red-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Sport • Klasse A1 • ab 16 Jahre
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Suzuki GSX 125</h3>
+                        <p class="text-gray-600 text-sm">Sportliches Einsteiger-Motorrad für Klasse A1</p>
+                    </div>
+
+                    <!-- Suzuki Gladius A2 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/suzuki_gladius.jpg" alt="Suzuki Gladius" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-orange-100 text-orange-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            34 PS mit ABS • Klasse A2 • ab 18 bis 24 Jahre
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Suzuki Gladius</h3>
+                        <p class="text-gray-600 text-sm">Sitzhöhe 765 mm bis 805 mm - perfekt für verschiedene Körpergrößen</p>
+                    </div>
+
+                    <!-- Suzuki SV 650 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/SuzukiSV650.jpg" alt="Suzuki SV 650" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-yellow-100 text-yellow-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Naked • Klasse A2 • ab 18 bis 24 Jahre
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Suzuki SV 650</h3>
+                        <p class="text-gray-600 text-sm">Sitzhöhe 715 mm - niedrige Sitzposition für bessere Kontrolle</p>
+                    </div>
+
+                    <!-- Suzuki Gladius A -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/suzuki_gladius (1).jpg" alt="Suzuki Gladius A" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            72 PS mit ABS • Klasse A • ab 25 Jahre
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Suzuki Gladius</h3>
+                        <p class="text-gray-600 text-sm">Eine Maschine ist tiefergelegt für bessere Bodenfreiheit</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mofa -->
+            <div class="mb-16">
+                <h2 class="text-3xl font-light text-center mb-12 text-gray-900">Mofa</h2>
+                <div class="max-w-md mx-auto">
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/SymRoller.jpg" alt="SYM Roller" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Roller • Mofa • ab 15 Jahre
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">SYM Roller</h3>
+                        <p class="text-gray-600 text-sm">Zuverlässiger 4-Takt Roller für den Mofa-Führerschein</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Anhänger -->
+            <div class="mb-16">
+                <h2 class="text-3xl font-light text-center mb-12 text-gray-900">Anhänger</h2>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Anhänger 1 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/anhaenger.jpg" alt="Anhänger 1" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-gray-100 text-gray-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Anhänger • Klasse BE
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Anhänger 1</h3>
+                        <p class="text-gray-600 text-sm">Professioneller Anhänger für BE-Ausbildung</p>
+                    </div>
+
+                    <!-- Anhänger 2 -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200">
+                        <div class="w-full h-48 mb-4 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
+                            <img src="../images/anhaenger2.jpg" alt="Anhänger 2" class="max-w-full max-h-full object-contain">
+                        </div>
+                        <div class="inline-block bg-gray-100 text-gray-800 text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                            Anhänger • Klasse BE
+                        </div>
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Anhänger 2</h3>
+                        <p class="text-gray-600 text-sm">Zusätzlicher Anhänger für verschiedene Übungen</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fahrzeug-Details Tabelle -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="bg-gradient-to-r from-gray-800 to-gray-900 text-white p-6">
+                    <h2 class="text-2xl font-bold">Fahrzeug-Details</h2>
+                    <p class="text-gray-300 mt-2">Technische Daten und Ausstattung unserer Fahrschulfahrzeuge</p>
+                </div>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-6 py-4 text-left font-semibold text-gray-900">Fahrzeug</th>
+                                <th class="px-6 py-4 text-left font-semibold text-gray-900">Klasse</th>
+                                <th class="px-6 py-4 text-left font-semibold text-gray-900">Getriebe</th>
+                                <th class="px-6 py-4 text-left font-semibold text-gray-900">Motor</th>
+                                <th class="px-6 py-4 text-left font-semibold text-gray-900">Besonderheiten</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">VW Tiguan</td>
+                                <td class="px-6 py-4 text-gray-600">B, B78, B197</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">2.0L TDI</td>
+                                <td class="px-6 py-4 text-gray-600">SUV, Allradantrieb</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">VW Golf 7</td>
+                                <td class="px-6 py-4 text-gray-600">B, B78, B197</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">1.4L TSI</td>
+                                <td class="px-6 py-4 text-gray-600">Zuverlässig, Komfortabel</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">VW Golf Sportsvan</td>
+                                <td class="px-6 py-4 text-gray-600">B, B78, B197</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">1.4L TSI</td>
+                                <td class="px-6 py-4 text-gray-600">Großer Innenraum, Einparkhilfe</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">VW Golf 8</td>
+                                <td class="px-6 py-4 text-gray-600">B, B78, B197</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">1.5L TSI</td>
+                                <td class="px-6 py-4 text-gray-600">Digitales Cockpit, Assistenzsysteme</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">KIA Sportage</td>
+                                <td class="px-6 py-4 text-gray-600">B</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">1.6L T-GDI</td>
+                                <td class="px-6 py-4 text-gray-600">Zuverlässig, Komfortabel</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">VW T-Roc</td>
+                                <td class="px-6 py-4 text-gray-600">B, B78, B197</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">1.5L TSI</td>
+                                <td class="px-6 py-4 text-gray-600">Kompaktes SUV, Sportlich</td>
+                            </tr>
+                            <tr class="hover:bg-red-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">Suzuki GSX 125</td>
+                                <td class="px-6 py-4 text-gray-600">A1</td>
+                                <td class="px-6 py-4 text-gray-600">Schaltgetriebe</td>
+                                <td class="px-6 py-4 text-gray-600">125ccm</td>
+                                <td class="px-6 py-4 text-gray-600">Sportlich, Einsteigerfreundlich</td>
+                            </tr>
+                            <tr class="hover:bg-red-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">Suzuki Gladius</td>
+                                <td class="px-6 py-4 text-gray-600">A2</td>
+                                <td class="px-6 py-4 text-gray-600">Schaltgetriebe</td>
+                                <td class="px-6 py-4 text-gray-600">650ccm</td>
+                                <td class="px-6 py-4 text-gray-600">34 PS mit ABS, Sitzhöhe 765-805mm</td>
+                            </tr>
+                            <tr class="hover:bg-red-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">Suzuki SV 650</td>
+                                <td class="px-6 py-4 text-gray-600">A2</td>
+                                <td class="px-6 py-4 text-gray-600">Schaltgetriebe</td>
+                                <td class="px-6 py-4 text-gray-600">650ccm</td>
+                                <td class="px-6 py-4 text-gray-600">Sitzhöhe 715mm, Niedrige Sitzposition</td>
+                            </tr>
+                            <tr class="hover:bg-red-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">Suzuki Gladius</td>
+                                <td class="px-6 py-4 text-gray-600">A</td>
+                                <td class="px-6 py-4 text-gray-600">Schaltgetriebe</td>
+                                <td class="px-6 py-4 text-gray-600">650ccm</td>
+                                <td class="px-6 py-4 text-gray-600">72 PS mit ABS, Tiefergelegt</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">SYM Roller</td>
+                                <td class="px-6 py-4 text-gray-600">Mofa</td>
+                                <td class="px-6 py-4 text-gray-600">Automatik</td>
+                                <td class="px-6 py-4 text-gray-600">50ccm</td>
+                                <td class="px-6 py-4 text-gray-600">4-Takt, Zuverlässig</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">Anhänger 1</td>
+                                <td class="px-6 py-4 text-gray-600">BE</td>
+                                <td class="px-6 py-4 text-gray-600">-</td>
+                                <td class="px-6 py-4 text-gray-600">-</td>
+                                <td class="px-6 py-4 text-gray-600">Professioneller Anhänger</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition-colors duration-200">
+                                <td class="px-6 py-4 font-semibold text-gray-900">Anhänger 2</td>
+                                <td class="px-6 py-4 text-gray-600">BE</td>
+                                <td class="px-6 py-4 text-gray-600">-</td>
+                                <td class="px-6 py-4 text-gray-600">-</td>
+                                <td class="px-6 py-4 text-gray-600">Zusätzlicher Anhänger</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warum unsere Fahrzeuge Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-light mb-4 text-gray-900">Warum unsere Fahrzeuge?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Wir setzen auf moderne, sichere und zuverlässige Fahrzeuge für eine optimale Lernumgebung.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-blue-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-shield-alt text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Sicherheit</h3>
+                    <p class="text-gray-600">Alle Fahrzeuge sind mit modernsten Sicherheitssystemen ausgestattet</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-tools text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Wartung</h3>
+                    <p class="text-gray-600">Regelmäßige Wartung und Inspektion für maximale Zuverlässigkeit</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-purple-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-leaf text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Umweltfreundlich</h3>
+                    <p class="text-gray-600">Moderne Motoren mit geringem Verbrauch und niedrigen Emissionen</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-orange-100 rounded-full flex items-center justify-center">
+                        <i class="fas fa-cog text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Technik</h3>
+                    <p class="text-gray-600">Aktuelle Fahrzeugtechnik für realistische Prüfungsbedingungen</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-light mb-4 text-gray-900">Bereit für deine Fahrstunde?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Buche jetzt deine Fahrstunde und lerne auf unseren modernen Fahrzeugen.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="../index.html#contact" class="bg-primary text-white px-8 py-3 font-medium hover:bg-primary-dark transition-colors rounded-lg">
+                    Jetzt Termin buchen
+                </a>
+                <a href="../index.html#contact" class="border border-primary text-primary px-8 py-3 font-medium hover:bg-primary-soft transition-colors rounded-lg">
+                    Fahrzeug anfragen
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="mb-4 logo">
+                        <div class="flex items-center">
+                            <div class="text-lg font-bold text-white">
+                                FAHRSCHULE BAUMGARTEN
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Deine professionelle Fahrschule in Hamburg.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Führerscheine</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse B</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">BF17</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse A1</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse A</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Service</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Theoriekurse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Fahrstunden</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Intensivkurse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Nachschulung</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Rechtliches</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Impressum</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Datenschutz</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">AGB</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 Fahrschule Baumgarten. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

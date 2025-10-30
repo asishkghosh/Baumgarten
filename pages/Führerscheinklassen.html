@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Führerscheinklassen - Fahrschule Baumgarten</title>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#20c8db',
+                        'primary-light': '#4dd4e3',
+                        'primary-dark': '#1bb3c4',
+                        'primary-soft': '#e6f7f9',
+                        'primary-muted': '#7dd3e0',
+                        'secondary': '#1e3a8a',
+                        'secondary-light': '#3b82f6',
+                        'accent': '#f8fafc',
+                        'text-dark': '#1f2937',
+                        'text-light': '#6b7280'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center logo">
+                    <a href="../index.html" class="text-lg font-bold text-gray-900">
+                        FAHRSCHULE BAUMGARTEN
+                    </a>
+                </div>
+                
+                <!-- Navigation Menu -->
+                <div class="hidden lg:flex space-x-6">
+                    <a href="../index.html#home" class="text-gray-600 hover:text-gray-900">Startseite</a>
+                    <a href="../index.html#about" class="text-gray-600 hover:text-gray-900">Über uns</a>
+                    <a href="Führerscheinklassen.html" class="text-gray-900 font-medium">Führerscheine</a>
+                    <a href="../index.html#theory" class="text-gray-600 hover:text-gray-900">Theorie</a>
+                    <a href="../index.html#instructors" class="text-gray-600 hover:text-gray-900">Fahrlehrer</a>
+                    <a href="../index.html#vehicles" class="text-gray-600 hover:text-gray-900">Fahrzeuge</a>
+                    <a href="../index.html#prices" class="text-gray-600 hover:text-gray-900">Preise</a>
+                    <a href="../index.html#contact" class="text-gray-600 hover:text-gray-900">Kontakt</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-600 hover:text-gray-900">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-2">
+                    <a href="../index.html#home" class="text-gray-600 hover:text-gray-900 py-2">Startseite</a>
+                    <a href="../index.html#about" class="text-gray-600 hover:text-gray-900 py-2">Über uns</a>
+                    <a href="Führerscheinklassen.html" class="text-gray-900 font-medium py-2">Führerscheine</a>
+                    <a href="../index.html#theory" class="text-gray-600 hover:text-gray-900 py-2">Theorie</a>
+                    <a href="../index.html#instructors" class="text-gray-600 hover:text-gray-900 py-2">Fahrlehrer</a>
+                    <a href="../index.html#vehicles" class="text-gray-600 hover:text-gray-900 py-2">Fahrzeuge</a>
+                    <a href="../index.html#prices" class="text-gray-600 hover:text-gray-900 py-2">Preise</a>
+                    <a href="../index.html#contact" class="text-gray-600 hover:text-gray-900 py-2">Kontakt</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h1 class="text-4xl font-light text-gray-900 mb-4">Führerscheinklassen</h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Übersicht aller verfügbaren Führerscheinklassen mit detaillierten Informationen zu Voraussetzungen, Ausbildung und Berechtigungen.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Führerscheinklassen Table -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-full">
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden">
+                <table class="w-full text-xs">
+                    <thead class="bg-gray-100">
+                        <tr>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-16">Klasse</th>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-24">Eingeschlossene Klassen</th>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-24">Notwendiger Vorbesitz</th>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-32">Mindesttheorie</th>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-32">Besondere Ausbildungsfahrten</th>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-24">Vorgeschriebenes Alter</th>
+                            <th class="px-3 py-3 text-left font-semibold text-gray-900 w-48">Hiermit darfst Du fahren...</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <!-- BF 17 -->
+                        <tr class="hover:bg-blue-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">BF 17</td>
+                            <td class="px-3 py-3 text-gray-600">L, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">wie Klasse B, B96 oder BE</td>
+                            <td class="px-3 py-3 text-gray-600">wie Klasse B, B96 oder BE</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">17 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">wie Klasse B, B96 oder BE<br><span class="text-blue-600 font-semibold">in Begleitung eines Erwachsenen</span></td>
+                        </tr>
+                        
+                        <!-- Klasse B -->
+                        <tr class="hover:bg-green-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">B</td>
+                            <td class="px-3 py-3 text-gray-600">L, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 2 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Kraftwagen bis max. 3,5 t mit 8 Personen außer dem Fahrer, Anhänger bis 750 kg zul. Ges.Gewicht, Anhänger über 750 kg wenn zul. Ges.Gewicht der Fahrzeugkombination ≤ 3500 kg</td>
+                        </tr>
+                        
+                        <!-- Klasse B78 -->
+                        <tr class="hover:bg-purple-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">B78</td>
+                            <td class="px-3 py-3 text-gray-600">L, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 2 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">wie Klasse B, aber nur mit Automatik</td>
+                        </tr>
+                        
+                        <!-- Klasse B196 -->
+                        <tr class="hover:bg-orange-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">B196</td>
+                            <td class="px-3 py-3 text-gray-600">L, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">4 * Unterricht Klasse A</td>
+                            <td class="px-3 py-3 text-gray-600">mindestens 10 Fahrstunden</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Diese Fahrerlaubnis der Klasse B berechtigt im Inland auch zum Führen von Krafträdern (auch mit Beiwagen) der Klasse A1</td>
+                        </tr>
+                        
+                        <!-- Klasse B197 -->
+                        <tr class="hover:bg-teal-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">B197</td>
+                            <td class="px-3 py-3 text-gray-600">L, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 2 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Wie Klasse B aber die Prüfung wurde auf einem Fahrzeug ohne Schaltgetriebe / mit Automatikgetriebe abgelegt (§ 17a FeV) (Mindestens 10 Fahrstunden auf dem Schaltgetriebe und einer 15 Minuten Testfahrt, in der man seine Schaltkompetenz nachweisen muss.) Hat nur bei Erweiterungen auf BE oder auf die Klassen C, C1, D, D1 Nachteile</td>
+                        </tr>
+                        
+                        <!-- Klasse B96 -->
+                        <tr class="hover:bg-pink-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">B96</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">Klasse B</td>
+                            <td class="px-3 py-3 text-gray-600">Keine Prüfung, aber besondere Schulung bei Deiner Fahrschule erforderlich</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Kraftwagen der Klasse B und Anhänger: bis 750 kg zul. Ges.Gewicht, Anhänger über 750 kg wenn zul. Ges.Gewicht der Fahrzeugkombination > 3500 kg ≤ 4250 kg</td>
+                        </tr>
+                        
+                        <!-- Klasse BE -->
+                        <tr class="hover:bg-indigo-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">BE</td>
+                            <td class="px-3 py-3 text-gray-600">L, M</td>
+                            <td class="px-3 py-3 text-gray-600">Klasse B</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">3 Überland, 1 Autobahn, 1 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Kraftwagen der Klasse B und Anhänger mit: 750 kg bis maximal 3500 kg zul. Ges.Gewicht</td>
+                        </tr>
+                        
+                        <!-- Klasse AM -->
+                        <tr class="hover:bg-yellow-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 2 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">15 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">alle Krafträder bis 50 ccm Hubraum und einer bauartbedingten Höchstgeschwindigkeit von 45 km/h</td>
+                        </tr>
+                        
+                        <!-- Klasse A -->
+                        <tr class="hover:bg-red-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">A</td>
+                            <td class="px-3 py-3 text-gray-600">A1, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 4 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">24 Jahre, 21 Jahre für Trikes</td>
+                            <td class="px-3 py-3 text-gray-600">alle Krafträder mit mehr als 50 ccm Hubraum oder einer bauartbedingten Höchstgeschwindigkeit von mehr als 45 km/h, Dreirädrige Kfz mit einer Leistung über 15 kW</td>
+                        </tr>
+                        
+                        <!-- Aufstieg A -->
+                        <tr class="hover:bg-gray-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">Aufstieg A</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">2 Jahre Klasse A</td>
+                            <td class="px-3 py-3 text-gray-600">keine Theorie Prüfung</td>
+                            <td class="px-3 py-3 text-gray-600">nur praktische Prüfung</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">20 Jahre bei Aufstieg von A2 auf A</td>
+                            <td class="px-3 py-3 text-gray-600">siehe Klasse A</td>
+                        </tr>
+                        
+                        <!-- Klasse A2 -->
+                        <tr class="hover:bg-emerald-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">A2</td>
+                            <td class="px-3 py-3 text-gray-600">A1, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 4 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">alle Krafträder mit einer Leistung von max. 35 KW, Verhältnis Leistung/Gewicht max. 0,2 kW/kg</td>
+                        </tr>
+                        
+                        <!-- Klasse A80 -->
+                        <tr class="hover:bg-sky-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">A80</td>
+                            <td class="px-3 py-3 text-gray-600">A1, AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 4 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">alle Krafträder mit einer Leistung von max. 35 KW, Verhältnis Leistung/Gewicht max. 0,2 kW/kg, zusätzlich dreirädrige Kfz mit einer Leistung über 15 KW / Mindestalter 21 Jahre. Prüfung wird mit einem Fahrzeug der Klasse A abgelegt. Mit 24 Jahre kann man dann automatisch Motorräder der Klasse A fahren</td>
+                        </tr>
+                        
+                        <!-- Aufstieg A2 -->
+                        <tr class="hover:bg-lime-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">Aufstieg A2</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">2 Jahre Klasse A1</td>
+                            <td class="px-3 py-3 text-gray-600">keine Theorie Prüfung</td>
+                            <td class="px-3 py-3 text-gray-600">nur praktische Prüfung</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">18 Jahre bei Aufstieg von A1 auf A2</td>
+                            <td class="px-3 py-3 text-gray-600">siehe Klasse A2</td>
+                        </tr>
+                        
+                        <!-- Klasse A1 -->
+                        <tr class="hover:bg-violet-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">A1</td>
+                            <td class="px-3 py-3 text-gray-600">AM</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">12 Doppelstd.* + 4 klassenspezif. Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">5 Überland, 4 Autobahn, 3 Nacht</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">16 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Krafträder bis max. 125 ccm bis max. 11 KW Leistung, Verhältnis Leistung/Gewicht max. 0,1 kW/kg, Dreirädrige Kfz mit symetrisch angeordneten Rädern und Hubraum über 50 ccm oder bauartbedingter Höchstgeschwindigkeit über 45 km/h, Leistung max. 15 kW</td>
+                        </tr>
+                        
+                        <!-- Mofa -->
+                        <tr class="hover:bg-stone-50 transition-colors duration-200">
+                            <td class="px-3 py-3 font-bold text-gray-900">Mofa</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-500 italic">---</td>
+                            <td class="px-3 py-3 text-gray-600">6 Doppelstd.</td>
+                            <td class="px-3 py-3 text-gray-600">90 min reines Fahren</td>
+                            <td class="px-3 py-3 text-gray-700 font-medium">15 Jahre</td>
+                            <td class="px-3 py-3 text-gray-600">Krafträder bis 50 ccm Hubraum und einer Höchstgeschwindigkeit von 25 km/h</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Note -->
+            <div class="mt-6 p-4 bg-gray-50 border-l-4 border-blue-500">
+                <p class="text-sm text-gray-700">
+                    <strong>Hinweis:</strong> * bei Vorbesitz eines Führerscheins verringern sich die Grunddoppelstunden auf 6 Doppelstunden.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-light mb-4 text-gray-900">Bereit für deinen Führerschein?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Kontaktiere uns für eine kostenlose Beratung und finde heraus, welche Führerscheinklasse für dich die richtige ist.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="../index.html#contact" class="bg-primary text-white px-8 py-3 font-medium hover:bg-primary-dark transition-colors rounded-lg">
+                    Jetzt anmelden
+                </a>
+                <a href="../index.html#contact" class="border border-primary text-primary px-8 py-3 font-medium hover:bg-primary-soft transition-colors rounded-lg">
+                    Kostenlos beraten lassen
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="mb-4 logo">
+                        <div class="flex items-center">
+                            <div class="text-lg font-bold text-white">
+                                FAHRSCHULE BAUMGARTEN
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Deine professionelle Fahrschule in Hamburg.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Führerscheine</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse B</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">BF17</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse A1</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse A</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Service</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Theoriekurse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Fahrstunden</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Intensivkurse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Nachschulung</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Rechtliches</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Impressum</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Datenschutz</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">AGB</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 Fahrschule Baumgarten. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

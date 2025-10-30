@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahrschule Baumgarten - Dein Führerschein in Hamburg</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#20c8db',
+                        'primary-light': '#4dd4e3',
+                        'primary-dark': '#1bb3c4',
+                        'primary-soft': '#e6f7f9',
+                        'primary-muted': '#7dd3e0',
+                        'secondary': '#1e3a8a',
+                        'secondary-light': '#3b82f6',
+                        'accent': '#f8fafc',
+                        'text-dark': '#1f2937',
+                        'text-light': '#6b7280'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center logo">
+                    <div class="text-lg font-bold text-gray-900">
+                        FAHRSCHULE BAUMGARTEN
+                    </div>
+                </div>
+                
+                <!-- Navigation Menu -->
+                <div class="hidden lg:flex space-x-6">
+                    <a href="#home" class="text-gray-600 hover:text-gray-900">Startseite</a>
+                    <a href="#about" class="text-gray-600 hover:text-gray-900">Über uns</a>
+                    <a href="pages/Führerscheinklassen.html" class="text-gray-600 hover:text-gray-900">Führerscheine</a>
+                    <a href="#theory" class="text-gray-600 hover:text-gray-900">Theorie</a>
+                    <a href="#instructors" class="text-gray-600 hover:text-gray-900">Fahrlehrer</a>
+                    <a href="pages/fahrzeuge.html" class="text-gray-600 hover:text-gray-900">Fahrzeuge</a>
+                    <a href="#prices" class="text-gray-600 hover:text-gray-900">Preise</a>
+                    <a href="#contact" class="text-gray-600 hover:text-gray-900">Kontakt</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-600 hover:text-gray-900">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-4">
+                <div class="flex flex-col space-y-2">
+                    <a href="#home" class="text-gray-600 hover:text-gray-900 py-2">Startseite</a>
+                    <a href="#about" class="text-gray-600 hover:text-gray-900 py-2">Über uns</a>
+                    <a href="pages/Führerscheinklassen.html" class="text-gray-600 hover:text-gray-900 py-2">Führerscheine</a>
+                    <a href="#theory" class="text-gray-600 hover:text-gray-900 py-2">Theorie</a>
+                    <a href="#instructors" class="text-gray-600 hover:text-gray-900 py-2">Fahrlehrer</a>
+                    <a href="pages/fahrzeuge.html" class="text-gray-600 hover:text-gray-900 py-2">Fahrzeuge</a>
+                    <a href="#prices" class="text-gray-600 hover:text-gray-900 py-2">Preise</a>
+                    <a href="#contact" class="text-gray-600 hover:text-gray-900 py-2">Kontakt</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-white py-24">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left side - Text content -->
+                <div class="space-y-8">
+                    <h1 class="text-5xl lg:text-6xl font-light text-gray-900 leading-tight">
+                       
+                        <span class="text-gray-900">Fahrschule Baumgarten</span> <br>
+
+                        <span class="text-gray-600">... hier lernst Du es!</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        Starte jetzt mit der Fahrschule Baumgarten in Hamburg.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button id="cta-primary" class="bg-primary text-white px-8 py-3 font-medium hover:bg-primary-dark transition-colors rounded-lg">
+                            Jetzt anmelden
+                        </button>
+                        <button id="cta-secondary" class="border border-primary text-primary px-8 py-3 font-medium hover:bg-primary-soft transition-colors rounded-lg">
+                            Kostenlos beraten lassen
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Right side - Hero image -->
+                <div class="flex justify-center lg:justify-end">
+                    <div class="w-full max-w-lg">
+                        <img src="images/hero_image.jpg"
+                             alt="Driving lesson in progress" 
+                             class="w-full h-96 object-contain">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warum wir Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-light mb-4 text-gray-900">Warum wir?</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="text-center">
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Erfahrene Fahrlehrer</h3>
+                    <p class="text-gray-600">Professionelle Ausbildung mit jahrelanger Erfahrung</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Moderne Fahrzeuge</h3>
+                    <p class="text-gray-600">Neueste Automatik- und Schaltfahrzeuge</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Flexible Termine</h3>
+                    <p class="text-gray-600">Termine die zu deinem Alltag passen</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-lg font-medium mb-3 text-gray-900">Hohe Erfolgsquote</h3>
+                    <p class="text-gray-600">Über 95% bestehen beim ersten Versuch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lernvideos: Fehler & Tipps Section -->
+    <section id="videos" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-light mb-4 text-gray-900">Lernvideos: Fehler & Tipps</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Lerne aus den häufigsten Fehlern und erhalte wertvolle Tipps für deine praktische Prüfung.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="group bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-gray-200">
+                    <div class="aspect-video mb-6 rounded-xl overflow-hidden shadow-md group-hover:shadow-lg transition-shadow duration-300">
+                        <video class="w-full h-full object-cover" controls>
+                            <source src="images/DriverCam.mp4" type="video/mp4">
+                            Ihr Browser unterstützt das Video-Element nicht.
+                        </video>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 bg-blue-500 rounded-full"></div>
+                            <h3 class="text-xl font-semibold text-gray-900">Parken - Häufige Fehler</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">Lerne die wichtigsten Parkregeln und vermeide typische Fehler beim Einparken. Perfekt für deine praktische Prüfung.</p>
+                        <div class="flex items-center justify-between pt-2">
+                            <span class="text-sm text-gray-500 font-medium"></span>
+                            <button class="inline-flex items-center px-4 py-2 bg-gray-900 text-white text-sm font-medium rounded-lg hover:bg-gray-800 transition-colors duration-200">
+                                <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M8 5v10l8-5-8-5z"/>
+                                </svg>
+                                Video ansehen
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="group bg-gradient-to-br from-gray-50 to-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-gray-200">
+                    <div class="aspect-video mb-6 rounded-xl overflow-hidden shadow-md group-hover:shadow-lg transition-shadow duration-300">
+                        <video class="w-full h-full object-cover" controls>
+                            <source src="images/DriverCam2.mp4" type="video/mp4">
+                            Ihr Browser unterstützt das Video-Element nicht.
+                        </video>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-2">
+                            <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+                            <h3 class="text-xl font-semibold text-gray-900">Vorfahrt richtig verstehen</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">Die wichtigsten Vorfahrtsregeln und wie du sie in der Prüfung richtig anwendest. Sicherheit im Straßenverkehr.</p>
+                        <div class="flex items-center justify-between pt-2">
+                            <span class="text-sm text-gray-500 font-medium"></span>
+                            <button class="inline-flex items-center px-4 py-2 bg-gray-900 text-white text-sm font-medium rounded-lg hover:bg-gray-800 transition-colors duration-200">
+                                <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M8 5v10l8-5-8-5z"/>
+                                </svg>
+                                Video ansehen
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Unsere Fahrlehrer Section -->
+    <section id="instructors" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-light mb-4 text-gray-900">Unsere Fahrlehrer</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Erfahrene und kompetente Fahrlehrer, die Sie professionell zu Ihrem Führerschein begleiten.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Ralf Baumgarten -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-primary-muted">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/ralfb.png" alt="Ralf Baumgarten" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-primary transition-colors duration-300">Ralf Baumgarten</h3>
+                    <div class="inline-block bg-primary-soft text-primary-dark text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 1985 • Alle Klassen
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Schult in sämtlichen Klassen inklusive B (Automatik). Über 40 Jahre Motorrad-Erfahrung mit vielen nützlichen Tipps für das Fahren auf 2 Rädern. Ihr direkter Ansprechpartner für alle Fragen.
+                    </p>
+                </div>
+
+                <!-- Ralf Agurks -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-primary-muted">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/ralfa.png" alt="Ralf Agurks" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-primary transition-colors duration-300">Ralf Agurks</h3>
+                    <div class="inline-block bg-primary-soft text-primary-dark text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 1985 • Langjährigster Ausbilder
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Unser langjährigster Ausbilder seit 1985. Spezialist für B-Ausbildung und Motorrad-Klassen A, A1, A begrenzt sowie M-Klasse. Schult auf einem VW Golf Sportsvan.
+                    </p>
+                </div>
+
+                <!-- Heinz Panning -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-purple-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/heinz.png" alt="Heinz Panning" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-purple-600 transition-colors duration-300">Heinz Panning</h3>
+                    <div class="inline-block bg-purple-100 text-purple-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2009 • Klasse B
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Seit dem 01.04.2009 bei uns und schult Sie für den Führerschein der Klasse B. Schult auf einem weißen KIA Sportage.
+                    </p>
+                </div>
+
+                <!-- Kay Ehlers -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-primary-muted">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/kay.png" alt="Kay Ehlers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-primary transition-colors duration-300">Kay Ehlers</h3>
+                    <div class="inline-block bg-primary-soft text-primary-dark text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2009 • Filiale Harburg
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Schult für alle Klassen A, A1, A begrenzt, B, BE, B787, B197, M und Mofa in Harburg. Macht auch Theorieunterricht für Auto und Motorrad. Fahrlehrer seit 1990. Schult auf einem hellblauen VW Tiguan.
+                    </p>
+                </div>
+
+                <!-- Andreas Heitmann -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-teal-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/andreas.png" alt="Andreas Heitmann" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-teal-600 transition-colors duration-300">Andreas Heitmann</h3>
+                    <div class="inline-block bg-teal-100 text-teal-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2011 • Filiale Harburg
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Schult für Klassen A, A1, B, BE, B78 und B197 in Harburg. Macht auch Theorieunterricht in Harburg. Fahrlehrer seit 1989. Schult auf einem VW Golf 8.
+                    </p>
+                </div>
+
+                <!-- Mike Niklewski -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-pink-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/miken.png" alt="Mike Niklewski" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-pink-600 transition-colors duration-300">Mike Niklewski</h3>
+                    <div class="inline-block bg-pink-100 text-pink-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2013 • Neugraben
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Seit dem 01.04.2013 bei uns und schult Sie für die Führerscheinklassen B, BE, B78 und B197 in Neugraben. Schult auf einem VW Tiguan.
+                    </p>
+                </div>
+
+                <!-- Rainer Nissen -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-indigo-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/rainer.png" alt="Rainer Nissen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-indigo-600 transition-colors duration-300">Rainer Nissen</h3>
+                    <div class="inline-block bg-indigo-100 text-indigo-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2021 • Neuwiedenthal
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Seit dem 15.07.2021 bei uns und schult Sie für die Führerscheinklassen B, BE, B78 und B197 in Neuwiedenthal. Schult auf einem T-Roc.
+                    </p>
+                </div>
+
+                <!-- Lars Lindenau -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-red-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/lars.png" alt="Lars Lindenau" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-red-600 transition-colors duration-300">Lars Lindenau</h3>
+                    <div class="inline-block bg-red-100 text-red-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 1996 • Motorrad-Spezialist
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Bereits seit 1996 bei uns und schult Sie für den Motorrad-Führerschein. Schult auf einem unserer Motorräder.
+                    </p>
+                </div>
+
+                <!-- Manfred Poschmann -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-yellow-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/manfred2.png" alt="Manfred Poschmann" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-yellow-600 transition-colors duration-300">Manfred Poschmann</h3>
+                    <div class="inline-block bg-yellow-100 text-yellow-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2016 • Neuwiedenthal
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Seit dem 01.04.2016 bei uns und schult Sie für die Führerscheinklasse B in Neuwiedenthal. Schult auf einem Golf T-Roc.
+                    </p>
+                </div>
+
+                <!-- Volker Parschau -->
+                <div class="group text-center bg-white rounded-2xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 border border-gray-100 hover:border-emerald-200">
+                    <div class="w-28 h-28 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-xl group-hover:shadow-2xl transition-shadow duration-300">
+                        <img src="images/volkerp.png" alt="Volker Parschau" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-emerald-600 transition-colors duration-300">Volker Parschau</h3>
+                    <div class="inline-block bg-emerald-100 text-emerald-800 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Seit 2025 • Alle Klassen
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Seit dem 01.06.2025 bei uns und schult Sie für die Führerscheinklassen A1, A2, B, BE, B78 und B197.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    
+
+    <!-- Schülerstimmen Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-light mb-4 text-gray-900">Schülerstimmen</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <p class="text-gray-600 mb-4 italic">"Super Fahrschule! Michael ist ein toller Fahrlehrer und sehr geduldig."</p>
+                    <p class="text-sm text-gray-500">- Anna K.</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-gray-600 mb-4 italic">"Flexible Termine und moderne Fahrzeuge. Kann ich nur empfehlen!"</p>
+                    <p class="text-sm text-gray-500">- Max L.</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-gray-600 mb-4 italic">"Sehr professionell und freundlich. Die Theoriekurse sind super strukturiert."</p>
+                    <p class="text-sm text-gray-500">- Lisa M.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt / Anmeldung Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-light mb-4 text-gray-900">Kontakt & Anmeldung</h2>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="text-lg font-medium mb-6 text-gray-900">Jetzt anmelden</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <input type="text" placeholder="Name *" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-gray-900" required>
+                        </div>
+                        <div>
+                            <input type="email" placeholder="E-Mail *" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-gray-900" required>
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="Telefonnummer" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-gray-900">
+                        </div>
+                        <div>
+                            <select class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-gray-900" required>
+                                <option value="">Führerscheinklasse wählen *</option>
+                                <option value="B">B - Pkw</option>
+                                <option value="BF17">BF17 - Begleitetes Fahren</option>
+                                <option value="A1">A1 - Leichtkrafträder</option>
+                                <option value="A">A - Motorräder</option>
+                            </select>
+                        </div>
+                        <div>
+                            <textarea rows="4" placeholder="Nachricht" class="w-full px-4 py-3 border border-gray-300 focus:outline-none focus:border-gray-900"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 font-medium hover:bg-primary-dark transition-colors rounded-lg">
+                            Anmeldung senden
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-medium mb-6 text-gray-900">Kontaktinformationen</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <p class="text-gray-600">+49 40 123 456 789</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-600">info@fahrschule-baumgarten.de</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-600">WhatsApp: +49 40 123 456 789</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-600">Musterstraße 123<br>20095 Hamburg</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="mb-4 logo">
+                        <div class="flex items-center">
+                            <div class="text-lg font-bold text-white">
+                                FAHRSCHULE BAUMGARTEN
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Deine professionelle Fahrschule in Hamburg.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Führerscheine</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse B</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">BF17</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse A1</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Klasse A</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Service</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Theoriekurse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Fahrstunden</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Intensivkurse</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Nachschulung</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-medium mb-4">Rechtliches</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Impressum</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Datenschutz</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">AGB</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Feedback</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 Fahrschule Baumgarten. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
